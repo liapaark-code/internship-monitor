@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-01T16:55:06.335Z",
+  "generatedAt": "2026-12-02T01:12:14.541Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
-    "open": 12,
-    "new24h": 1,
+    "open": 13,
+    "new24h": 2,
     "closed24h": 0,
-    "summer2027": 3
+    "summer2027": 4
   },
   "recentEvents": [
+    {
+      "type": "new",
+      "company": "Adobe",
+      "title": "2027 Intern – Product Design",
+      "location": "Job available in 2 locations San Francisco, California, United States of America San Jose, California, United States of America",
+      "url": "https://careers.adobe.com/us/en/job/R173804/2027-Intern-Product-Design",
+      "firstSeen": "2026-12-02T01:10:37.307Z",
+      "is2027": true,
+      "at": "2026-12-02T01:10:37.318Z"
+    },
     {
       "type": "new",
       "company": "Adobe",
@@ -248,19 +258,17 @@
       "firstSeen": "2026-07-21T14:44:44.232Z",
       "is2027": false,
       "at": "2026-07-21T14:44:44.269Z"
-    },
-    {
-      "type": "new",
-      "company": "Apple",
-      "title": "Audio Product Design Intern",
-      "location": "LocationShanghai",
-      "url": "https://jobs.apple.com/en-us/details/200669923-3715/audio-product-design-intern",
-      "firstSeen": "2026-07-21T14:44:44.232Z",
-      "is2027": false,
-      "at": "2026-07-21T14:44:44.259Z"
     }
   ],
   "openJobs": [
+    {
+      "company": "Adobe",
+      "title": "2027 Intern – Product Design",
+      "location": "Job available in 2 locations San Francisco, California, United States of America San Jose, California, United States of America",
+      "url": "https://careers.adobe.com/us/en/job/R173804/2027-Intern-Product-Design",
+      "firstSeen": "2026-12-02T01:10:37.307Z",
+      "is2027": true
+    },
     {
       "company": "Adobe",
       "title": "2027 Intern – Experience Design",
@@ -362,7 +370,7 @@
     {
       "name": "Google",
       "openCount": 1,
-      "lastChecked": "2026-12-01T05:30:18.061Z"
+      "lastChecked": "2026-12-02T01:08:06.222Z"
     },
     {
       "name": "YouTube",
@@ -377,7 +385,7 @@
     {
       "name": "Apple",
       "openCount": 8,
-      "lastChecked": "2026-12-01T05:30:53.289Z"
+      "lastChecked": "2026-12-02T01:08:39.945Z"
     },
     {
       "name": "Capital One",
@@ -402,7 +410,7 @@
     {
       "name": "Amazon",
       "openCount": 2,
-      "lastChecked": "2026-12-01T05:31:46.071Z"
+      "lastChecked": "2026-12-02T01:09:31.939Z"
     },
     {
       "name": "IBM",
@@ -411,8 +419,8 @@
     },
     {
       "name": "Adobe",
-      "openCount": 1,
-      "lastChecked": "2026-12-01T05:32:49.871Z"
+      "openCount": 2,
+      "lastChecked": "2026-12-02T01:10:37.307Z"
     },
     {
       "name": "American Express",
