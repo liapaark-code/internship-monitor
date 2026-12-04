@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:58:09.560Z",
+  "generatedAt": "2026-12-04T14:22:45.912Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
@@ -362,7 +362,7 @@
     {
       "name": "Google",
       "openCount": 1,
-      "lastChecked": "2026-12-04T03:54:03.945Z"
+      "lastChecked": "2026-12-04T14:18:19.313Z"
     },
     {
       "name": "YouTube",
@@ -377,7 +377,7 @@
     {
       "name": "Apple",
       "openCount": 8,
-      "lastChecked": "2026-12-04T03:54:37.182Z"
+      "lastChecked": "2026-12-04T14:18:53.319Z"
     },
     {
       "name": "Capital One",
@@ -402,7 +402,7 @@
     {
       "name": "Amazon",
       "openCount": 2,
-      "lastChecked": "2026-12-04T03:55:30.004Z"
+      "lastChecked": "2026-12-04T14:19:45.938Z"
     },
     {
       "name": "IBM",
@@ -412,7 +412,7 @@
     {
       "name": "Adobe",
       "openCount": 1,
-      "lastChecked": "2026-12-04T03:56:34.118Z"
+      "lastChecked": "2026-12-04T14:21:03.967Z"
     },
     {
       "name": "American Express",
