@@ -70,3 +70,25 @@ Call log:
 24:07  No changes.
 24:07  Widget feed updated.
 24:07  === Check cycle finished (0 notification(s)) ===
+03:18  === Daily summary ===
+03:18    Internship Monitor Daily Summary
+03:18    Checked:
+03:18    18 companies
+03:18    New jobs:
+03:18    0
+03:18    Still Open:
+03:18    12
+03:18    Closed Today:
+03:18    0
+03:18  SMS DRY-RUN — daily summary would be:
+03:18    | Internship Monitor Daily Summary
+03:18    | Checked:
+03:18    | 18 companies
+03:18    | New jobs:
+03:18    | 0
+03:18    | Still Open:
+03:18    | 12
+03:18    | Closed Today:
+03:18    | 0
+03:18  Discord DRY-RUN (no webhook configured).
+03:18  Widget feed updated.
