@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-08T23:08:17.069Z",
+  "generatedAt": "2026-12-09T09:34:30.162Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
-    "open": 12,
-    "new24h": 0,
+    "open": 13,
+    "new24h": 1,
     "closed24h": 0,
     "summer2027": 3
   },
   "recentEvents": [
+    {
+      "type": "new",
+      "company": "Apple",
+      "title": "Battery Product Design Engineer - Intern",
+      "location": "LocationShanghai",
+      "url": "https://jobs.apple.com/en-us/details/200698383-3715/battery-product-design-engineer-intern",
+      "firstSeen": "2026-12-09T09:31:05.482Z",
+      "is2027": false,
+      "at": "2026-12-09T09:31:05.488Z"
+    },
     {
       "type": "new",
       "company": "Adobe",
@@ -248,19 +258,17 @@
       "firstSeen": "2026-07-21T14:44:44.232Z",
       "is2027": false,
       "at": "2026-07-21T14:44:44.278Z"
-    },
-    {
-      "type": "new",
-      "company": "Apple",
-      "title": "Input Device Product Design Intern",
-      "location": "LocationShenzhen",
-      "url": "https://jobs.apple.com/en-us/details/200663491-3435/input-device-product-design-intern",
-      "firstSeen": "2026-07-21T14:44:44.232Z",
-      "is2027": false,
-      "at": "2026-07-21T14:44:44.269Z"
     }
   ],
   "openJobs": [
+    {
+      "company": "Apple",
+      "title": "Battery Product Design Engineer - Intern",
+      "location": "LocationShanghai",
+      "url": "https://jobs.apple.com/en-us/details/200698383-3715/battery-product-design-engineer-intern",
+      "firstSeen": "2026-12-09T09:31:05.482Z",
+      "is2027": false
+    },
     {
       "company": "Adobe",
       "title": "2027 Intern – Product Design",
@@ -362,7 +370,7 @@
     {
       "name": "Google",
       "openCount": 1,
-      "lastChecked": "2026-12-08T23:04:14.260Z"
+      "lastChecked": "2026-12-09T09:30:28.272Z"
     },
     {
       "name": "YouTube",
@@ -376,8 +384,8 @@
     },
     {
       "name": "Apple",
-      "openCount": 8,
-      "lastChecked": "2026-12-08T23:04:48.651Z"
+      "openCount": 9,
+      "lastChecked": "2026-12-09T09:31:05.482Z"
     },
     {
       "name": "Capital One",
@@ -402,7 +410,7 @@
     {
       "name": "Amazon",
       "openCount": 2,
-      "lastChecked": "2026-12-08T23:05:41.118Z"
+      "lastChecked": "2026-12-09T09:32:00.035Z"
     },
     {
       "name": "IBM",
@@ -412,7 +420,7 @@
     {
       "name": "Adobe",
       "openCount": 1,
-      "lastChecked": "2026-12-08T23:06:42.472Z"
+      "lastChecked": "2026-12-09T09:33:01.079Z"
     },
     {
       "name": "American Express",
