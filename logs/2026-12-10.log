@@ -1,0 +1,22 @@
+08:59  === Daily summary ===
+08:59    Internship Monitor Daily Summary
+08:59    Checked:
+08:59    18 companies
+08:59    New jobs:
+08:59    0
+08:59    Still Open:
+08:59    13
+08:59    Closed Today:
+08:59    0
+08:59  SMS DRY-RUN — daily summary would be:
+08:59    | Internship Monitor Daily Summary
+08:59    | Checked:
+08:59    | 18 companies
+08:59    | New jobs:
+08:59    | 0
+08:59    | Still Open:
+08:59    | 13
+08:59    | Closed Today:
+08:59    | 0
+08:59  Discord DRY-RUN (no webhook configured).
+08:59  Widget feed updated.

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T02:25:24.890Z",
+  "generatedAt": "2026-12-10T14:59:07.082Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
     "open": 13,
-    "new24h": 1,
+    "new24h": 0,
     "closed24h": 0,
     "summer2027": 3
   },
