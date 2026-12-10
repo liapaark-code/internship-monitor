@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:59:07.082Z",
+  "generatedAt": "2026-12-10T17:46:48.458Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
-    "open": 13,
+    "open": 12,
     "new24h": 0,
-    "closed24h": 0,
-    "summer2027": 3
+    "closed24h": 1,
+    "summer2027": 2
   },
   "recentEvents": [
     {
@@ -270,14 +270,6 @@
       "is2027": false
     },
     {
-      "company": "Adobe",
-      "title": "2027 Intern – Product Design",
-      "location": "Job available in 2 locations San Francisco, California, United States of America San Jose, California, United States of America",
-      "url": "https://careers.adobe.com/us/en/job/R173804/2027-Intern-Product-Design",
-      "firstSeen": "2026-12-02T01:10:37.307Z",
-      "is2027": true
-    },
-    {
       "company": "Apple",
       "title": "iPad Product Design Intern",
       "location": "LocationShenzhen",
@@ -370,7 +362,7 @@
     {
       "name": "Google",
       "openCount": 1,
-      "lastChecked": "2026-12-10T02:21:24.730Z"
+      "lastChecked": "2026-12-10T17:42:26.605Z"
     },
     {
       "name": "YouTube",
@@ -385,7 +377,7 @@
     {
       "name": "Apple",
       "openCount": 9,
-      "lastChecked": "2026-12-10T02:21:58.573Z"
+      "lastChecked": "2026-12-10T17:43:00.792Z"
     },
     {
       "name": "Capital One",
@@ -410,7 +402,7 @@
     {
       "name": "Amazon",
       "openCount": 2,
-      "lastChecked": "2026-12-10T02:22:51.452Z"
+      "lastChecked": "2026-12-10T17:43:54.921Z"
     },
     {
       "name": "IBM",
@@ -419,8 +411,8 @@
     },
     {
       "name": "Adobe",
-      "openCount": 1,
-      "lastChecked": "2026-12-10T02:23:52.552Z"
+      "openCount": 0,
+      "lastChecked": "2026-12-10T17:45:12.787Z"
     },
     {
       "name": "American Express",
