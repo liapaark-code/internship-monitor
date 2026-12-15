@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T18:34:34.988Z",
+  "generatedAt": "2026-12-15T15:20:24.908Z",
   "timezone": "America/Chicago",
   "companiesMonitored": 18,
   "counts": {
-    "open": 12,
+    "open": 11,
     "new24h": 0,
-    "closed24h": 0,
+    "closed24h": 1,
     "summer2027": 2
   },
   "recentEvents": [
@@ -319,14 +319,6 @@
     },
     {
       "company": "Apple",
-      "title": "Product Design Engineering Intern",
-      "location": "LocationTaipei",
-      "url": "https://jobs.apple.com/en-us/details/200674739-3950/product-design-engineering-intern",
-      "firstSeen": "2026-07-30T05:39:18.345Z",
-      "is2027": false
-    },
-    {
-      "company": "Apple",
       "title": "Product Design Undergrad Internships",
       "location": "LocationVarious Locations within United States",
       "url": "https://jobs.apple.com/en-us/details/200664000-3810/product-design-undergrad-internships",
@@ -362,7 +354,7 @@
     {
       "name": "Google",
       "openCount": 1,
-      "lastChecked": "2026-12-14T18:30:32.465Z"
+      "lastChecked": "2026-12-15T15:15:45.949Z"
     },
     {
       "name": "YouTube",
@@ -376,8 +368,8 @@
     },
     {
       "name": "Apple",
-      "openCount": 9,
-      "lastChecked": "2026-12-14T18:31:05.909Z"
+      "openCount": 8,
+      "lastChecked": "2026-12-15T15:16:38.173Z"
     },
     {
       "name": "Capital One",
@@ -402,7 +394,7 @@
     {
       "name": "Amazon",
       "openCount": 2,
-      "lastChecked": "2026-12-14T18:31:57.996Z"
+      "lastChecked": "2026-12-15T15:17:30.617Z"
     },
     {
       "name": "IBM",
